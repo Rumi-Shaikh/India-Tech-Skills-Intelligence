@@ -1,0 +1,17 @@
+role_category,company_size_bucket,posting_count
+Business Analyst,Large (1000+),59
+Business Analyst,Mid (100-999),1
+Business Analyst,Small/Startup (<100),560
+Data Analyst,Large (1000+),118
+Data Analyst,Mid (100-999),4
+Data Analyst,Small/Startup (<100),1064
+Data Engineer,Large (1000+),21
+Data Engineer,Small/Startup (<100),101
+Data Scientist,Large (1000+),68
+Data Scientist,Mid (100-999),3
+Data Scientist,Small/Startup (<100),571
+Machine Learning Engineer,Large (1000+),56
+Machine Learning Engineer,Mid (100-999),1
+Machine Learning Engineer,Small/Startup (<100),530
+Python Developer,Large (1000+),11
+Python Developer,Small/Startup (<100),192

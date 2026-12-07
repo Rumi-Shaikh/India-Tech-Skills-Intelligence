@@ -1,0 +1,7 @@
+role_category,priority_skills,fresher_friendly_percentage,main_barrier,onsite_percentage,remote_percentage
+Data Analyst,"Data analysis, Excel, Python, Power BI",25.08,Mostly on-site postings,91.57,6.49
+Business Analyst,"Business analysis, Excel, project management, market research",13.76,Mostly on-site postings,95.0,3.87
+Data Engineer,"SQL, data processing, data warehousing, data quality",6.35,Lower fresher-friendly share,88.52,10.66
+Data Scientist,"Python, data analysis, machine learning, SQL",9.95,Higher experience requirements,83.33,14.17
+Machine Learning Engineer,"Python, AI, machine learning, deep learning",14.66,"Mostly on-site, but relatively more remote postings",77.0,20.95
+Python Developer,"Python, backend development, Django, SQL",12.8,Mostly on-site postings,96.06,2.46

@@ -1,0 +1,7 @@
+role,learn_first,learn_next,practice_project
+Data Analyst,"Excel, SQL, data analysis","Python, Power BI",Sales and business performance dashboard
+Business Analyst,"Business analysis, Excel, requirements gathering","Project management, market research",Business problem analysis and solution proposal
+Data Engineer,"SQL, Python, data processing","Data warehousing, data quality",Build a simple data cleaning and ETL pipeline
+Data Scientist,"Python, SQL, data analysis","Statistics, machine learning",Predictive analysis using a public dataset
+Machine Learning Engineer,"Python, machine learning, AI fundamentals","Deep learning, NLP",Train and deploy a simple machine learning model
+Python Developer,"Python, SQL, backend fundamentals","Django, HTML, CSS, JavaScript",Create a simple database-backed web application
